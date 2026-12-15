@@ -27,6 +27,8 @@ namespace auto_apms_ros2control
  *
  * The targeted controller manager's service name is derived from the 'controller_manager' input port via the
  * NodeRegistrationOptions::topic pattern "(input:controller_manager)/list_controller_types".
+ *
+ * @ingroup auto_apms_ros2control
  */
 class ListControllerTypes
 : public auto_apms_behavior_tree::core::RosServiceNode<controller_manager_msgs::srv::ListControllerTypes>

@@ -39,6 +39,8 @@ namespace auto_apms_ros2control
  *
  * The topic is derived from the 'controller_manager' input port via the NodeRegistrationOptions::topic pattern
  * "(input:controller_manager)/introspection_data/full".
+ *
+ * @ingroup auto_apms_ros2control
  */
 class CheckInterfaceValue : public auto_apms_behavior_tree::core::RosSubscriberNode<pal_statistics_msgs::msg::Statistics>
 {

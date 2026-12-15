@@ -33,6 +33,8 @@ namespace auto_apms_ros2control
  * The targeted controller manager's service name is derived from the 'controller_manager' input port via the
  * NodeRegistrationOptions::topic pattern "(input:controller_manager)/switch_controller". Multiple controller names
  * are given as a ';'-separated list.
+ *
+ * @ingroup auto_apms_ros2control
  */
 class SwitchController
 : public auto_apms_behavior_tree::core::RosServiceNode<controller_manager_msgs::srv::SwitchController>

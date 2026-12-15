@@ -34,6 +34,8 @@ namespace auto_apms_ros2control
  * NodeRegistrationOptions::topic pattern "(input:controller_manager)/<service>".
  *
  * @tparam ServiceT One of the single-controller controller_manager_msgs services.
+ *
+ * @ingroup auto_apms_ros2control
  */
 template <class ServiceT>
 class ControllerRequestTemplate : public auto_apms_behavior_tree::core::RosServiceNode<ServiceT>
@@ -80,6 +82,7 @@ public:
 };
 
 /// @brief Loads a controller into the controller manager.
+/// @ingroup auto_apms_ros2control
 class LoadController : public ControllerRequestTemplate<controller_manager_msgs::srv::LoadController>
 {
 public:
@@ -87,6 +90,7 @@ public:
 };
 
 /// @brief Configures a loaded controller (transition to the 'inactive' state).
+/// @ingroup auto_apms_ros2control
 class ConfigureController : public ControllerRequestTemplate<controller_manager_msgs::srv::ConfigureController>
 {
 public:
@@ -94,6 +98,7 @@ public:
 };
 
 /// @brief Cleans up an inactive controller (transition back to the 'unconfigured' state).
+/// @ingroup auto_apms_ros2control
 class CleanupController : public ControllerRequestTemplate<controller_manager_msgs::srv::CleanupController>
 {
 public:
@@ -101,6 +106,7 @@ public:
 };
 
 /// @brief Unloads a controller from the controller manager.
+/// @ingroup auto_apms_ros2control
 class UnloadController : public ControllerRequestTemplate<controller_manager_msgs::srv::UnloadController>
 {
 public:
