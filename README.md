@@ -9,12 +9,10 @@ python3 <auto-apms>/tools/make_integration_banner.py \
 
 <p align="center">
   <a href="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/jazzy.yaml"><img alt="Jazzy (apt)" src="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/jazzy.yaml/badge.svg?branch=master"></a>
-  <a href="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/kilted.yaml"><img alt="Kilted (apt)" src="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/kilted.yaml/badge.svg?branch=master"></a>
   <a href="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/lyrical.yaml"><img alt="Lyrical (apt)" src="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/lyrical.yaml/badge.svg?branch=master"></a>
   <a href="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/rolling.yaml"><img alt="Rolling (apt)" src="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/rolling.yaml/badge.svg?branch=master"></a>
   <br>
   <a href="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/jazzy-source.yaml"><img alt="Jazzy (source)" src="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/jazzy-source.yaml/badge.svg?branch=master"></a>
-  <a href="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/kilted-source.yaml"><img alt="Kilted (source)" src="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/kilted-source.yaml/badge.svg?branch=master"></a>
   <a href="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/lyrical-source.yaml"><img alt="Lyrical (source)" src="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/lyrical-source.yaml/badge.svg?branch=master"></a>
   <a href="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/rolling-source.yaml"><img alt="Rolling (source)" src="https://github.com/AutoAPMS/auto_apms_ros2control/actions/workflows/rolling-source.yaml/badge.svg?branch=master"></a>
 </p>
@@ -70,7 +68,7 @@ ActivateMyController:
 
 ## Supported distributions
 
-Jazzy, Kilted, Lyrical and Rolling.
+Jazzy, Lyrical and Rolling.
 
 - **apt** workflows build against the released AutoAPMS packages.
 - **source** workflows build against AutoAPMS `master` to catch incompatibilities before a release.
